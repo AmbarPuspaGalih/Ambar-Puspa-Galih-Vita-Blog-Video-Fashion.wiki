@@ -1,0 +1,3 @@
+Ambar Puspa Galih Vita Blog Video Fashion To place emphasis or strength on inline text, simply place _ (underscores) around the text for emphasis or * (asterisks) around the text for strength. In most browsers, _mytext_ will appear as italics and *mytext* will appear as bold.
+
+To force italics or bold, simply double the characters: __mytext__ will appear italic and **mytext** will appear as bold text.
